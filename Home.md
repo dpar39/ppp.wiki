@@ -1,4 +1,4 @@
-TODO List:
+**TODO List**
 - Figure out deployment process
 - EA model
  - Happy path scenario for client/server requests
