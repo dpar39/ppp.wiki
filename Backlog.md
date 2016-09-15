@@ -1,5 +1,5 @@
 **TODO List**
-- Figure out deployment process
+- Design deployment process to Azure or Bluemix
 - EA model
  - Happy path scenario for client/server requests
 
